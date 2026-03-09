@@ -1,0 +1,10 @@
+venv
+.venv
+__pycache__
+*.pyc
+.git
+seoul_apt_2024.csv
+.env
+README.md
+tests
+.github
